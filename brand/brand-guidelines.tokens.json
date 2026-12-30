@@ -1,0 +1,1319 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Brand guidelines of Electronics Engineering, version 1.0, for programs and AI tools. The same content for people is in brand-guidelines.pdf.",
+  "$extensions": {
+    "com.github.electronics-engineering": {
+      "version": "1.0",
+      "date": "2026-12-31",
+      "howToUse": [
+        "Follow every rule in \"rules\". Level \"must\" and \"must not\" have no exceptions, \"should\" needs a reason to differ, \"may\" is allowed but not needed.",
+        "Take colors from the group \"dark\". The group \"light\" has the same names for the light theme.",
+        "Web pages and web based apps load brand.css, which has all values as CSS variables.",
+        "Orange is only in the logo. Everything else uses the grays and the blue, and charts use the four trace colors."
+      ],
+      "rules": [
+        {
+          "id": "gray-first",
+          "topic": "color",
+          "level": "must",
+          "title": "Gray first",
+          "text": "The grays of VS Code carry apps, pages and documents. They cover about 85% of the area."
+        },
+        {
+          "id": "blue-works",
+          "topic": "color",
+          "level": "must",
+          "title": "Blue does the work",
+          "text": "Buttons, links, the selected item and the first line in a chart are blue."
+        },
+        {
+          "id": "orange-logo",
+          "topic": "color",
+          "level": "must",
+          "title": "Orange belongs to the logo",
+          "text": "Only the logo is orange. Everything else uses the other colors of this guide, mostly gray and blue."
+        },
+        {
+          "id": "orange-never",
+          "topic": "color",
+          "level": "must not",
+          "title": "What is never orange",
+          "text": "Buttons, links, text, icons, warnings, chart lines, backgrounds and borders are never orange."
+        },
+        {
+          "id": "live",
+          "topic": "color",
+          "level": "should",
+          "title": "What is live",
+          "text": "A blue dot marks what is running right now, beside a word such as Recording, Measuring or Sending."
+        },
+        {
+          "id": "dark-first",
+          "topic": "color",
+          "level": "should",
+          "title": "Dark is the standard",
+          "text": "Dark comes first. Apps and pages also offer light, and follow the setting of the system."
+        },
+        {
+          "id": "contrast",
+          "topic": "color",
+          "level": "must",
+          "title": "Easy to read",
+          "text": "Text has a contrast of at least 4.5 to 1 against its background. Symbols and chart lines have at least 3 to 1."
+        },
+        {
+          "id": "by-name",
+          "topic": "color",
+          "level": "must",
+          "title": "Colors have names",
+          "text": "Apps and pages take colors by their name from the CSS or the token file, never as a number typed by hand."
+        },
+        {
+          "id": "status-words",
+          "topic": "signals",
+          "level": "must",
+          "title": "Never by color alone",
+          "text": "Good, warning and bad always come with a symbol and a word. The word keeps the normal text color."
+        },
+        {
+          "id": "chart-order",
+          "topic": "signals",
+          "level": "must",
+          "title": "A fixed order",
+          "text": "Chart lines take the four colors in their order. Every line has its name at its end."
+        },
+        {
+          "id": "chart-instrument",
+          "topic": "signals",
+          "level": "should",
+          "title": "Like on the instrument",
+          "text": "If a tool shows the channels of an instrument, each channel keeps the color it has there."
+        },
+        {
+          "id": "chart-four",
+          "topic": "signals",
+          "level": "should",
+          "title": "Four at most",
+          "text": "More than four lines go into a second chart."
+        },
+        {
+          "id": "code-colors",
+          "topic": "signals",
+          "level": "should",
+          "title": "Code looks like in VS Code",
+          "text": "Code blocks use the colors of the theme Dark Modern. Its orange strings are the only exception from the orange rule."
+        },
+        {
+          "id": "logo-standard",
+          "topic": "logo",
+          "level": "must",
+          "title": "The standard",
+          "text": "The standard logo is two letters E, orange and white, on a gray tile. Use it whenever you can."
+        },
+        {
+          "id": "logo-space",
+          "topic": "logo",
+          "level": "must",
+          "title": "Space around it",
+          "text": "Keep 2 units free on every side of the logo. That is an eighth of the tile."
+        },
+        {
+          "id": "logo-size",
+          "topic": "logo",
+          "level": "must",
+          "title": "Smallest size",
+          "text": "The tile is at least 16 pixels wide on screens and 5 millimeters in print."
+        },
+        {
+          "id": "logo-no-tile",
+          "topic": "logo",
+          "level": "may",
+          "title": "Without the tile",
+          "text": "On the logo gray and on darker backgrounds, the two letters may stand alone."
+        },
+        {
+          "id": "logo-one-color",
+          "topic": "logo",
+          "level": "may",
+          "title": "In one color",
+          "text": "The white and the black version are only for places where a second color is impossible: stamps, engraving, symbols in a menu bar."
+        },
+        {
+          "id": "logo-unchanged",
+          "topic": "logo",
+          "level": "must not",
+          "title": "The logo stays as it is",
+          "text": "The logo is never recolored, turned, stretched, outlined or shaded, and its halves are never swapped."
+        },
+        {
+          "id": "name",
+          "topic": "logo",
+          "level": "must",
+          "title": "The name",
+          "text": "The name is written in full: Electronics Engineering. Beside the logo it is set in Barlow Bold."
+        },
+        {
+          "id": "type-three",
+          "topic": "type",
+          "level": "must",
+          "title": "Three typefaces",
+          "text": "Barlow for headings, Inter for text, JetBrains Mono for code and measured values."
+        },
+        {
+          "id": "type-size",
+          "topic": "type",
+          "level": "must",
+          "title": "Not too small",
+          "text": "Text has at least 12 pixels in apps, 14 pixels on web pages and 8 points in print."
+        },
+        {
+          "id": "icon-grid",
+          "topic": "icons",
+          "level": "must",
+          "title": "One grid",
+          "text": "Icons are drawn on a grid of 16 units. Project icons keep 2 units free at the edge."
+        },
+        {
+          "id": "icon-project",
+          "topic": "icons",
+          "level": "must",
+          "title": "Project icons",
+          "text": "A project icon is a white drawing on the gray tile, with one blue part that covers less than a fifth of the icon."
+        },
+        {
+          "id": "icon-group",
+          "topic": "icons",
+          "level": "must",
+          "title": "Group icons",
+          "text": "A group icon is a gray shape with a white drawing, without a tile and without blue."
+        },
+        {
+          "id": "icon-lines",
+          "topic": "icons",
+          "level": "should",
+          "title": "Strong lines",
+          "text": "Lines are at least 1.4 units thick, so that they stay visible at 32 pixels."
+        },
+        {
+          "id": "picture-flat",
+          "topic": "pictures",
+          "level": "must",
+          "title": "Flat",
+          "text": "Pictures have no gradients, no shadows, no glow and no photos."
+        },
+        {
+          "id": "picture-true",
+          "topic": "pictures",
+          "level": "must",
+          "title": "Technically right",
+          "text": "The circuit works, the cable ends in the right socket, and the traces look like real ones."
+        },
+        {
+          "id": "picture-order",
+          "topic": "pictures",
+          "level": "should",
+          "title": "In order",
+          "text": "Objects stand on the logo gray, in rows of the same height and with the same gaps."
+        },
+        {
+          "id": "ui-button",
+          "topic": "apps",
+          "level": "should",
+          "title": "One blue button",
+          "text": "Each view has at most one filled blue button. All others are quiet."
+        },
+        {
+          "id": "ui-lines",
+          "topic": "apps",
+          "level": "must",
+          "title": "Lines, not shadows",
+          "text": "Areas are separated by lines of 1 pixel. Only what floats has a shadow: menus and dialogs."
+        },
+        {
+          "id": "ui-space",
+          "topic": "apps",
+          "level": "should",
+          "title": "Steps of 4",
+          "text": "Distances are multiples of 4 pixels. Corners have 4, 6 or 12 pixels."
+        },
+        {
+          "id": "words-short",
+          "topic": "words",
+          "level": "must",
+          "title": "Say what it does",
+          "text": "One short sentence, in plain words."
+        },
+        {
+          "id": "words-with",
+          "topic": "words",
+          "level": "must",
+          "title": "Name what it works with",
+          "text": "Makers and models, not promises."
+        },
+        {
+          "id": "words-numbers",
+          "topic": "words",
+          "level": "must",
+          "title": "Give numbers with units",
+          "text": "Put both numbers side by side."
+        },
+        {
+          "id": "words-links",
+          "topic": "words",
+          "level": "must",
+          "title": "Links say what happens",
+          "text": "One word is often enough."
+        },
+        {
+          "id": "words-errors",
+          "topic": "words",
+          "level": "must",
+          "title": "Errors help",
+          "text": "Say what is wrong and what to do."
+        },
+        {
+          "id": "words-version",
+          "topic": "words",
+          "level": "should",
+          "title": "No version numbers",
+          "text": "Front pages show none. Download always leads to the newest release."
+        }
+      ],
+      "examples": {
+        "words-short": {
+          "write": "Saves instrument screens over the network.",
+          "avoid": "A powerful next-generation solution for screen capture."
+        },
+        "words-with": {
+          "write": "For Rigol, Keysight, Siglent, Tektronix",
+          "avoid": "Supports all major vendors"
+        },
+        "words-numbers": {
+          "write": "Starts in 4 s, before it took 12 s.",
+          "avoid": "Starts three times faster."
+        },
+        "words-links": {
+          "write": "Download",
+          "avoid": "Click here to learn more"
+        },
+        "words-errors": {
+          "write": "No instrument found. Is it on the same network?",
+          "avoid": "Error 0x80072EE2"
+        }
+      },
+      "shareOfAreaInPercent": {
+        "gray": 85,
+        "text": 10,
+        "blue": 5
+      },
+      "contrast": {
+        "dark": {
+          "strong": {
+            "ground": 18.6,
+            "surface": 17.4,
+            "raised": 16.1,
+            "active": 15.3,
+            "logo-gray": 10.3
+          },
+          "text": {
+            "ground": 10.1,
+            "surface": 9.4,
+            "raised": 8.7,
+            "active": 8.3,
+            "logo-gray": 5.6
+          },
+          "quiet": {
+            "ground": 5.5,
+            "surface": 5.1,
+            "raised": 4.7,
+            "active": 4.5,
+            "logo-gray": 3
+          },
+          "blue": {
+            "ground": 7.5,
+            "surface": 7,
+            "raised": 6.5,
+            "active": 6.1,
+            "logo-gray": 4.1
+          }
+        },
+        "light": {
+          "strong": {
+            "ground": 16.2,
+            "surface": 15.6,
+            "raised": 15.6,
+            "active": 13.5
+          },
+          "text": {
+            "ground": 11.2,
+            "surface": 10.7,
+            "raised": 10.7,
+            "active": 9.3
+          },
+          "quiet": {
+            "ground": 6.2,
+            "surface": 6,
+            "raised": 6,
+            "active": 5.2
+          },
+          "blue": {
+            "ground": 5.3,
+            "surface": 5.1,
+            "raised": 5.1,
+            "active": 4.4
+          }
+        }
+      },
+      "logo": {
+        "grid": 16,
+        "margin": 2,
+        "pinThickness": 2,
+        "pinLength": 3,
+        "gap": 3,
+        "clearSpace": 2,
+        "smallestPixels": 16,
+        "smallestMillimeters": 5,
+        "left": "M8 2H2V4H5V7H2V9H5V12H2V14H8Z",
+        "right": "M8 2H14V4H11V7H14V9H11V12H14V14H8Z",
+        "oneColor": "M7.5 2H2V4H5V7H2V9H5V12H2V14H7.5ZM8.5 2H14V4H11V7H14V9H11V12H14V14H8.5Z",
+        "unit": "a sixteenth of the tile",
+        "colors": {
+          "tile": "{brand.gray}",
+          "left": "{brand.orange}",
+          "right": "{brand.white}"
+        }
+      },
+      "icons": {
+        "grid": 16,
+        "project": {
+          "ground": "{brand.gray}",
+          "drawing": "{brand.white}",
+          "onePart": "{dark.blue}"
+        },
+        "group": {
+          "shape": "#6B747E",
+          "drawing": "{brand.white}"
+        }
+      },
+      "colorsInVSCode": {
+        "ground": {
+          "dark": "editor.background",
+          "light": "editor.background"
+        },
+        "surface": {
+          "dark": "sideBar.background",
+          "light": "sideBar.background"
+        },
+        "raised": {
+          "dark": "menu.background",
+          "light": "menu.background"
+        },
+        "active": {
+          "dark": "menubar.selectionBackground",
+          "light": "menubar.selectionBackground"
+        },
+        "line": {
+          "dark": "menu.border",
+          "light": "menu.border"
+        },
+        "border": {
+          "dark": "dropdown.border",
+          "light": "dropdown.border"
+        },
+        "strong": {
+          "dark": "button.foreground",
+          "light": "foreground"
+        },
+        "text": {
+          "dark": "foreground",
+          "light": "foreground (Light Modern)"
+        },
+        "quiet": {
+          "dark": "descriptionForeground",
+          "light": "descriptionForeground"
+        },
+        "off": {
+          "dark": "disabledForeground",
+          "light": "disabledForeground"
+        },
+        "blue": {
+          "dark": "textLink.foreground (Dark Modern)",
+          "light": "textLink.foreground"
+        },
+        "blue-strong": {
+          "dark": "button.background (Dark Modern)",
+          "light": "button.background"
+        },
+        "blue-hover": {
+          "dark": "button.hoverBackground (Dark Modern)",
+          "light": "button.hoverBackground"
+        }
+      },
+      "files": {
+        "design/logo.svg": "The logo, for everything that can show SVG",
+        "design/logo.png": "The logo with 512 × 512 pixels, for profile pictures",
+        "design/logo-white.svg": "One color, for dark backgrounds",
+        "design/logo-black.svg": "One color, for light backgrounds",
+        "design/banner.svg": "The banner, original",
+        "profile/banner.png": "The banner with 1800 × 600 pixels",
+        "profile/icons/": "Icons of the projects and groups, SVG",
+        "brand/brand-guidelines.pdf": "These guidelines for people",
+        "brand/brand-guidelines.tokens.json": "The same rules and values for programs and AI tools",
+        "brand/brand.css": "The colors, fonts and sizes as CSS variables"
+      }
+    }
+  },
+  "brand": {
+    "$type": "color",
+    "gray": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2314,
+          0.2549,
+          0.2824
+        ],
+        "hex": "#3b4148"
+      },
+      "$description": "Background of the logo, the icons and the banner"
+    },
+    "orange": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.851,
+          0.4667,
+          0.3412
+        ],
+        "hex": "#d97757"
+      },
+      "$description": "Left half of the logo, and nothing else"
+    },
+    "white": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Right half of the logo, and the name on dark backgrounds"
+    }
+  },
+  "dark": {
+    "$type": "color",
+    "ground": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0706,
+          0.0745,
+          0.0784
+        ],
+        "hex": "#121314"
+      },
+      "$description": "The main area"
+    },
+    "surface": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.098,
+          0.102,
+          0.1059
+        ],
+        "hex": "#191a1b"
+      },
+      "$description": "Side bars, title bar, status bar, inputs"
+    },
+    "raised": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1255,
+          0.1294,
+          0.1333
+        ],
+        "hex": "#202122"
+      },
+      "$description": "Menus, dialogs and cards"
+    },
+    "active": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1412,
+          0.1451,
+          0.149
+        ],
+        "hex": "#242526"
+      },
+      "$description": "Selected rows and code blocks"
+    },
+    "line": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1647,
+          0.1686,
+          0.1725
+        ],
+        "hex": "#2a2b2c"
+      },
+      "$description": "Lines between areas, 1 pixel"
+    },
+    "border": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2,
+          0.2078,
+          0.2118
+        ],
+        "hex": "#333536"
+      },
+      "$description": "Edges of inputs and quiet buttons"
+    },
+    "strong": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "Headings and measured values"
+    },
+    "text": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.749,
+          0.749,
+          0.749
+        ],
+        "hex": "#bfbfbf"
+      },
+      "$description": "Normal text"
+    },
+    "quiet": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.549,
+          0.549,
+          0.549
+        ],
+        "hex": "#8c8c8c"
+      },
+      "$description": "Labels, units and hints"
+    },
+    "off": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3333,
+          0.3333,
+          0.3333
+        ],
+        "hex": "#555555"
+      },
+      "$description": "What cannot be used right now"
+    },
+    "blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.302,
+          0.6667,
+          0.9882
+        ],
+        "hex": "#4daafc"
+      },
+      "$description": "Links, active symbols, focus"
+    },
+    "blue-strong": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0.4706,
+          0.8314
+        ],
+        "hex": "#0078d4"
+      },
+      "$description": "Filled buttons, always with white text"
+    },
+    "blue-hover": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0078,
+          0.4314,
+          0.7569
+        ],
+        "hex": "#026ec1"
+      },
+      "$description": "A filled button under the pointer"
+    },
+    "trace-1": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2157,
+          0.5804,
+          1
+        ],
+        "hex": "#3794ff"
+      },
+      "$description": "First line in a chart"
+    },
+    "trace-2": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0431,
+          0.7294,
+          0.4706
+        ],
+        "hex": "#0bba78"
+      },
+      "$description": "Second line"
+    },
+    "trace-3": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7373,
+          0.2471,
+          0.7373
+        ],
+        "hex": "#bc3fbc"
+      },
+      "$description": "Third line"
+    },
+    "trace-4": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7412,
+          0.6,
+          0
+        ],
+        "hex": "#bd9900"
+      },
+      "$description": "Fourth line"
+    },
+    "good": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.451,
+          0.7882,
+          0.5686
+        ],
+        "hex": "#73c991"
+      },
+      "$description": "Passed or connected"
+    },
+    "warning": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8,
+          0.6549,
+          0
+        ],
+        "hex": "#cca700"
+      },
+      "$description": "Works, but look at it"
+    },
+    "bad": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9451,
+          0.298,
+          0.298
+        ],
+        "hex": "#f14c4c"
+      },
+      "$description": "Failed, over the limit"
+    }
+  },
+  "light": {
+    "$type": "color",
+    "ground": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      },
+      "$description": "The main area"
+    },
+    "surface": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9804,
+          0.9804,
+          0.9922
+        ],
+        "hex": "#fafafd"
+      },
+      "$description": "Side bars, title bar, status bar, inputs"
+    },
+    "raised": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9804,
+          0.9804,
+          0.9922
+        ],
+        "hex": "#fafafd"
+      },
+      "$description": "Menus, dialogs and cards"
+    },
+    "active": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9176,
+          0.9176,
+          0.9176
+        ],
+        "hex": "#eaeaea"
+      },
+      "$description": "Selected rows and code blocks"
+    },
+    "line": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8941,
+          0.898,
+          0.902
+        ],
+        "hex": "#e4e5e6"
+      },
+      "$description": "Lines between areas, 1 pixel"
+    },
+    "border": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8471,
+          0.8471,
+          0.8471
+        ],
+        "hex": "#d8d8d8"
+      },
+      "$description": "Edges of inputs and quiet buttons"
+    },
+    "strong": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1255,
+          0.1255,
+          0.1255
+        ],
+        "hex": "#202020"
+      },
+      "$description": "Headings and measured values"
+    },
+    "text": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.2314,
+          0.2314,
+          0.2314
+        ],
+        "hex": "#3b3b3b"
+      },
+      "$description": "Normal text"
+    },
+    "quiet": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3765,
+          0.3765,
+          0.3765
+        ],
+        "hex": "#606060"
+      },
+      "$description": "Labels, units and hints"
+    },
+    "off": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7333,
+          0.7333,
+          0.7333
+        ],
+        "hex": "#bbbbbb"
+      },
+      "$description": "What cannot be used right now"
+    },
+    "blue": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0.4118,
+          0.8
+        ],
+        "hex": "#0069cc"
+      },
+      "$description": "Links, active symbols, focus"
+    },
+    "blue-strong": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0.4118,
+          0.8
+        ],
+        "hex": "#0069cc"
+      },
+      "$description": "Filled buttons, always with white text"
+    },
+    "blue-hover": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0.3882,
+          0.7569
+        ],
+        "hex": "#0063c1"
+      },
+      "$description": "A filled button under the pointer"
+    },
+    "trace-1": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0,
+          0.4118,
+          0.8
+        ],
+        "hex": "#0069cc"
+      },
+      "$description": "First line in a chart"
+    },
+    "trace-2": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.0627,
+          0.4863,
+          0.0627
+        ],
+        "hex": "#107c10"
+      },
+      "$description": "Second line"
+    },
+    "trace-3": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7373,
+          0.0196,
+          0.7373
+        ],
+        "hex": "#bc05bc"
+      },
+      "$description": "Third line"
+    },
+    "trace-4": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5804,
+          0.5961,
+          0
+        ],
+        "hex": "#949800"
+      },
+      "$description": "Fourth line"
+    },
+    "good": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3451,
+          0.4863,
+          0.0471
+        ],
+        "hex": "#587c0c"
+      },
+      "$description": "Passed or connected"
+    },
+    "warning": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5373,
+          0.3333,
+          0.0118
+        ],
+        "hex": "#895503"
+      },
+      "$description": "Works, but look at it"
+    },
+    "bad": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6784,
+          0.0275,
+          0.0275
+        ],
+        "hex": "#ad0707"
+      },
+      "$description": "Failed, over the limit"
+    }
+  },
+  "code": {
+    "$type": "color",
+    "$description": "Colors of code on dark grounds, from the VS Code theme Dark Modern",
+    "keyword": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3373,
+          0.6118,
+          0.8392
+        ],
+        "hex": "#569cd6"
+      },
+      "$description": "Keywords such as int"
+    },
+    "control": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7725,
+          0.5255,
+          0.7529
+        ],
+        "hex": "#c586c0"
+      },
+      "$description": "Control words such as while"
+    },
+    "function": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8627,
+          0.8627,
+          0.6667
+        ],
+        "hex": "#dcdcaa"
+      },
+      "$description": "Functions"
+    },
+    "type": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3059,
+          0.7882,
+          0.6902
+        ],
+        "hex": "#4ec9b0"
+      },
+      "$description": "Types"
+    },
+    "variable": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6118,
+          0.8627,
+          0.9961
+        ],
+        "hex": "#9cdcfe"
+      },
+      "$description": "Variables"
+    },
+    "number": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7098,
+          0.8078,
+          0.6588
+        ],
+        "hex": "#b5cea8"
+      },
+      "$description": "Numbers"
+    },
+    "string": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8078,
+          0.5686,
+          0.4706
+        ],
+        "hex": "#ce9178"
+      },
+      "$description": "Text in quotes"
+    },
+    "comment": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4157,
+          0.6,
+          0.3333
+        ],
+        "hex": "#6a9955"
+      },
+      "$description": "Comments"
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "heading": {
+      "$value": [
+        "Barlow",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "The name and all headings"
+    },
+    "text": {
+      "$value": [
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "All other text, in apps and on pages"
+    },
+    "mono": {
+      "$value": [
+        "JetBrains Mono",
+        "Consolas",
+        "ui-monospace",
+        "monospace"
+      ],
+      "$description": "Code, measured values and file names"
+    }
+  },
+  "text": {
+    "$type": "typography",
+    "title": {
+      "$value": {
+        "fontFamily": "{font.heading}",
+        "fontSize": {
+          "value": 40,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.1
+      },
+      "$description": "Title of a page"
+    },
+    "section": {
+      "$value": {
+        "fontFamily": "{font.heading}",
+        "fontSize": {
+          "value": 28,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.214
+      },
+      "$description": "Heading of a section"
+    },
+    "small": {
+      "$value": {
+        "fontFamily": "{font.heading}",
+        "fontSize": {
+          "value": 20,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3
+      },
+      "$description": "Small heading"
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.625
+      },
+      "$description": "Text on pages"
+    },
+    "app": {
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.385
+      },
+      "$description": "Text in apps"
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.text}",
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.333
+      },
+      "$description": "The smallest text"
+    },
+    "value": {
+      "$value": {
+        "fontFamily": "{font.mono}",
+        "fontSize": {
+          "value": 32,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.125
+      },
+      "$description": "Measured values"
+    },
+    "code": {
+      "$value": {
+        "fontFamily": "{font.mono}",
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.538
+      },
+      "$description": "Code"
+    }
+  },
+  "space": {
+    "4": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "8": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "12": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "16": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "24": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "32": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "48": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      }
+    },
+    "$type": "dimension"
+  },
+  "radius": {
+    "$type": "dimension",
+    "small": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Checkboxes and tags"
+    },
+    "control": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "Buttons, inputs and rows in menus"
+    },
+    "window": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Windows, dialogs and cards"
+    }
+  }
+}

@@ -1,9 +1,9 @@
 <!--
-  The front page of the organisation: every public project, grouped by what somebody wants to do.
+  The front page of the organization: every public project, grouped by what somebody wants to do.
 
-  A new project needs an icon in "icons" (SVG, a square of 16 units, only the grey, orange and white of the others) and a
-  paragraph like the ones below. Keep the sentence short, so that it fits beside the icon on a phone. No version numbers:
-  "Download" leads to the newest release by itself.
+  A new project needs an icon in "icons" (SVG, a square of 16 units: gray tile, white drawing, one blue part, see
+  brand/brand-guidelines.pdf) and a paragraph like the ones below. Keep the sentence short, so that it fits beside the
+  icon on a phone. No version numbers: "Download" leads to the newest release by itself.
 -->
 
 ![Electronics Engineering: a schematic, a spectrum, a board layout, code and a timing diagram next to an oscilloscope, a multimeter, a soldering iron and other tools](banner.png)
