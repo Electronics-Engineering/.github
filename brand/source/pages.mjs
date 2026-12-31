@@ -30,7 +30,7 @@ page('short', 'The brand on one page', 'Dark grays and blue like in VS Code, and
 <div class="card"><div class="show">${['ground', 'surface', 'active', 'border'].map((k, i) => `<i class="chip" style="background:var(--${k});border:1px solid #4a4b4c;margin-left:${i ? -14 : 0}px"></i>`).join('')}</div>${say('gray-first')}</div>
 <div class="card"><div class="show"><b class="button">Save</b><span class="link">Download</span></div>${say('blue-works')}</div>
 <div class="card"><div class="show">${tile(52)}</div>${say('orange-logo')}</div>
-<div class="card"><div class="show" style="gap:12px">${['ion-screen-capture', 'rigol-wifi', 'image-reducer', 'xcan'].map(f => svg(44, art(load, f))).join('')}</div>${say('icon-project')}</div>
+<div class="card"><div class="show" style="gap:12px">${['ion-screen-capture', 'rigol-wifi', 'image-indexer', 'xcan'].map(f => svg(44, art(load, f))).join('')}</div>${say('icon-project')}</div>
 <div class="card"><div class="show" style="align-items:baseline;gap:18px"><span style="font:700 46px/50px Barlow" class="strong">Aa</span><span style="font:500 40px/50px Inter" class="strong">Aa</span><span style="font:500 36px/50px 'JetBrains Mono'" class="strong">Aa</span></div>${say('type-three')}</div>
 <div class="card"><div class="show"><span class="strong" style="font-size:15px;line-height:22px">“${B.examples['words-short'][0]}”</span></div>${say('words-short')}</div>
 </div>`, { nav: 'In short' });
@@ -107,16 +107,16 @@ page('contrast', 'Easy to read', rule('contrast').text, `
 
 const face = (f, sample, css) => `<div><div class="face strong" style="${css}">${sample}</div><h2>${f.family}</h2><p>${f.use}.</p></div>`;
 const styleOf = ([font, weight, size, line]) => `font:${weight} ${size}px/${line}px '${B.fonts[font].family}'`;
-const samples = { title: 'Image Reducer', section: 'Test equipment', small: 'Rigol Wi-Fi', value: '3.300 V', body: 'Saves instrument screens over the network.', app: 'Settings are saved automatically.', label: 'Sample rate', code: 'uint16_t value = adc_read(3);' };
+const samples = { title: 'Image Indexer', section: 'Test equipment', small: 'Rigol Wi-Fi', value: '3.300 V', body: 'Saves instrument screens over the network.', app: 'Settings are saved automatically.', label: 'Sample rate', code: 'uint16_t value = adc_read(3);' };
 const weightName = { 400: 'Regular', 500: 'Medium', 600: 'SemiBold', 700: 'Bold' };
 page('type', 'Type', rule('type-three').text, `
 <div class="three" style="margin-top:2px">${face(B.fonts.heading, 'Aa 0123', "font:700 58px/64px Barlow")}${face(B.fonts.text, 'Aa 0123', "font:500 50px/64px Inter;letter-spacing:-.02em")}${face(B.fonts.mono, 'Aa 0123', "font:500 44px/64px 'JetBrains Mono';letter-spacing:-.04em")}</div>
 <table class="styles"><thead><tr><th>Sample</th><th style="width:84px">Name</th><th style="width:208px">Style</th><th style="width:144px">For</th></tr></thead><tbody>${Object.entries(samples).map(([k, s]) => { const t = B.textStyles[k]; return `<tr><td class="strong" style="${styleOf(t)}">${s}</td><td><code>${k}</code></td><td>${B.fonts[t[0]].family} ${weightName[t[1]]} ${t[2]}/${t[3]}</td><td>${t[4]}</td></tr>`; }).join('')}</tbody></table>
 <p class="note">Sizes are pixels: letter size and line height. ${rule('type-size').text} All three typefaces are free, under the SIL Open Font License.</p>`);
 
-const icons = load => { const k = 19, big = `<svg width="${k * 16}" height="${k * 16}" viewBox="0 0 16 16" role="img" aria-label="The icon of Image Reducer on the grid">${art(load, 'image-reducer')}<path d="${Array.from({ length: 17 }, (_, i) => `M${i} 0V16M0 ${i}H16`).join('')}" stroke="#fff" stroke-opacity=".14" stroke-width=".05"/><rect x="2" y="2" width="12" height="12" fill="none" stroke="var(--text)" stroke-width=".06" stroke-dasharray=".28 .22"/></svg>`;
+const icons = load => { const k = 19, big = `<svg width="${k * 16}" height="${k * 16}" viewBox="0 0 16 16" role="img" aria-label="The icon of Image Indexer on the grid">${art(load, 'image-indexer')}<path d="${Array.from({ length: 17 }, (_, i) => `M${i} 0V16M0 ${i}H16`).join('')}" stroke="#fff" stroke-opacity=".14" stroke-width=".05"/><rect x="2" y="2" width="12" height="12" fill="none" stroke="var(--text)" stroke-width=".06" stroke-dasharray=".28 .22"/></svg>`;
   const item = (f, n, s) => `<div>${svg(s, art(load, f))}<small>${n}</small></div>`;
-  return `<div class="split" style="grid-template-columns:304px 1fr;gap:44px;margin-top:4px"><div>${big}</div><div class="stack" style="gap:26px"><div>${say('icon-project')}<div class="set" style="margin-top:14px">${item('ion-screen-capture', 'ION Screen Capture', 72)}${item('rigol-wifi', 'Rigol Wi-Fi', 72)}${item('image-reducer', 'Image Reducer', 72)}${item('xcan', 'XCAN', 72)}</div></div>
+  return `<div class="split" style="grid-template-columns:304px 1fr;gap:44px;margin-top:4px"><div>${big}</div><div class="stack" style="gap:26px"><div>${say('icon-project')}<div class="set" style="margin-top:14px">${item('ion-screen-capture', 'ION Screen Capture', 72)}${item('rigol-wifi', 'Rigol Wi-Fi', 72)}${item('image-indexer', 'Image Indexer', 72)}${item('xcan', 'XCAN', 72)}</div></div>
 <div>${say('icon-group')}<div class="set" style="margin-top:14px">${item('test-equipment', 'Test equipment', 48)}${item('displays', 'Displays', 48)}${item('interfaces', 'Interfaces', 48)}</div></div></div></div>
 <div class="split" style="grid-template-columns:304px 1fr;gap:44px;margin-top:34px">${say('icon-grid')}${say('icon-lines', ' style="max-width:330px"')}</div>`; };
 page('icons', 'Icons', 'Made like the logo: the same grid and the same gray, but with one blue part.', icons);

@@ -26,10 +26,10 @@ For DM858, DG800&nbsp;Pro, DG900&nbsp;Pro · with a USB dongle · **[Guide](http
 
 ## <a name="displays"><img src="icons/displays.svg" width="32" height="32" align="absmiddle" alt=""></a> Displays
 
-<a href="https://github.com/Electronics-Engineering/Image-Reducer"><img src="icons/image-reducer.svg" width="64" height="64" align="left" alt="Image Reducer"></a>
-**[Image Reducer](https://github.com/Electronics-Engineering/Image-Reducer)**<br>
+<a href="https://github.com/Electronics-Engineering/Image-Indexer"><img src="icons/image-indexer.svg" width="64" height="64" align="left" alt="Image Indexer"></a>
+**[Image Indexer](https://github.com/Electronics-Engineering/Image-Indexer)**<br>
 Smaller PNG files, and pictures for displays.<br>
-For LVGL, TouchGFX or your own code · works in your browser · **[Open](https://electronics-engineering.github.io/Image-Reducer/)**
+For LVGL, TouchGFX or your own code · works in your browser · **[Open](https://electronics-engineering.github.io/Image-Indexer/)**
 
 <br clear="left">
 
